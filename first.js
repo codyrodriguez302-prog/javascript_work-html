@@ -1,5 +1,10 @@
-let x,y,z;
-x=5;
-y=6;
-z=x+y;
-let user="manu", age=17,fat="true";
+function sum_of_squares(num){let i = 1;
+    let sum = 0;
+    do{
+        sum+=i**2;
+        i+=2;
+
+    }while (i<num);
+return sum;
+}
+console.log(sum_of_squares(134001));
